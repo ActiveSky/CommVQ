@@ -38,5 +38,6 @@
     "qwen2.5-7b": "Qwen/Qwen2.5-7B-Instruct",
     "llama70b": "meta-llama/Llama-3.1-70B-Instruct",
     "llama70b-kivi-k2v2": "meta-llama/Llama-3.1-70B-Instruct",
-    "llama70b-kivi-k1v1": "meta-llama/Llama-3.1-70B-Instruct"
+    "llama70b-kivi-k1v1": "meta-llama/Llama-3.1-70B-Instruct",
+    "commvq-1bit": "/root/code/CommVQ/models/commvq/Llama-3.1-8B-Instruct-CommVQ-1bit"
 }

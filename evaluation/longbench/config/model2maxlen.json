@@ -11,6 +11,7 @@
     "qwen-1.8b-4k-4096": 3500,
     "qwen-1.8b-4k-2048": 3500,
     "llama": 127500,
+    "commvq-1bit": 127500,
     "llama-kivi-k2v2": 127500,
     "llama-kivi-k2v1": 127500,
     "llama-kivi-k1v1": 127500,
